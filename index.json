@@ -1,0 +1,569 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Official DSH bundles",
+    "zh": "DSH 官方组合包"
+  },
+  "description": {
+    "en": "Optional DeepSeek Harness bundles published on npm, curated from the installed DSH catalog.",
+    "zh": "从已安装 DSH 的目录整理出的官方可选组合包（发布在 npm 上）。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      },
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      },
+      "workflow": {
+        "title": {
+          "en": "Workflow",
+          "zh": "工作流"
+        }
+      },
+      "integration": {
+        "title": {
+          "en": "Integrations",
+          "zh": "集成"
+        }
+      },
+      "input": {
+        "title": {
+          "en": "Input",
+          "zh": "输入"
+        }
+      }
+    },
+    "labels": {
+      "experimental": {
+        "title": {
+          "en": "Experimental",
+          "zh": "实验性"
+        }
+      },
+      "macos": {
+        "title": {
+          "en": "macOS only",
+          "zh": "仅 macOS"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+      "title": {
+        "en": "Terminal panel",
+        "zh": "终端面板"
+      },
+      "description": {
+        "en": "Let the agent run long-lived commands in terminals you can watch in the sidebar.",
+        "zh": "让智能体在侧边栏可查看的终端里运行长命令。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "terminal",
+          "shell",
+          "pty"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007106,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-search",
+      "title": {
+        "en": "Session search",
+        "zh": "会话搜索"
+      },
+      "description": {
+        "en": "Give agents tools to search and read earlier sessions from the current workspace.",
+        "zh": "让智能体搜索并读取当前工作区里此前的会话。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "session",
+          "search",
+          "sqlite"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
+      "title": {
+        "en": "Ralph loop",
+        "zh": "Ralph 循环"
+      },
+      "description": {
+        "en": "Run explicitly requested repeated work with fresh agents.",
+        "zh": "用全新的智能体执行你明确要求的重复工作。"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "workflow",
+          "loop"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007173,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+      "title": {
+        "en": "Session titles",
+        "zh": "会话标题刷新"
+      },
+      "description": {
+        "en": "Refresh session titles as new human prompts arrive.",
+        "zh": "随着新的提问到来持续刷新会话标题。"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "session",
+          "title"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007130,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+      "title": {
+        "en": "Voice input",
+        "zh": "语音输入"
+      },
+      "description": {
+        "en": "Experimental voice input with local SenseVoice; downloads its runtime on first use.",
+        "zh": "实验性语音输入，使用本地 SenseVoice，首次使用会下载运行时。"
+      },
+      "metadata": {
+        "category": "input",
+        "keywords": [
+          "voice",
+          "speech",
+          "sensevoice"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007126,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+      "title": {
+        "en": "Reasoning translation",
+        "zh": "思维链翻译"
+      },
+      "description": {
+        "en": "Experimental machine translation of expanded reasoning.",
+        "zh": "实验性机器翻译，用于翻译展开的推理内容。"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "translation",
+          "reasoning"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007026,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+      "title": {
+        "en": "Inspector",
+        "zh": "检查器"
+      },
+      "description": {
+        "en": "Optional Web bundle for raw session logs and chat node inspection.",
+        "zh": "可选的 Web 组合包，查看原始会话日志与聊天节点。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "debug",
+          "session",
+          "inspector"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007028,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+      "title": {
+        "en": "Worktree tool",
+        "zh": "Worktree 工具"
+      },
+      "description": {
+        "en": "Model tool that creates and enters a new Git worktree.",
+        "zh": "让模型创建并进入新的 Git worktree。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "git",
+          "worktree"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007001,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-forge-bundle",
+      "title": {
+        "en": "Forge",
+        "zh": "变更请求面板"
+      },
+      "description": {
+        "en": "Change request panel and worktree option for sessions in Git repositories.",
+        "zh": "为 Git 仓库中的会话提供变更请求面板与 worktree 选项。"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "git",
+          "pull request",
+          "forge"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007006,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-liveshare",
+      "title": {
+        "en": "LiveShare",
+        "zh": "会话共享"
+      },
+      "description": {
+        "en": "Share a session through a separate Relay at the view or bounded-write tier.",
+        "zh": "通过独立的 Relay 以只读或有界写入级别共享会话。"
+      },
+      "metadata": {
+        "category": "integration",
+        "keywords": [
+          "share",
+          "share session",
+          "relay"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007087,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-auto-review",
+      "title": {
+        "en": "Auto review",
+        "zh": "自动审查"
+      },
+      "description": {
+        "en": "Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset.",
+        "zh": "为 Auto 权限预设提供逐工具的 LLM 授权审查。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "approval",
+          "permission",
+          "review"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007064,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+      "title": {
+        "en": "Badge skill",
+        "zh": "徽章技能"
+      },
+      "description": {
+        "en": "Let agents add a \"powered by dsh\" badge to documents, pull requests, and other outputs.",
+        "zh": "让智能体在文档、PR 等产出中加入“powered by dsh”徽章。"
+      },
+      "metadata": {
+        "category": "workflow",
+        "keywords": [
+          "skill",
+          "badge"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007012,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+      "title": {
+        "en": "Plugin market",
+        "zh": "插件市场"
+      },
+      "description": {
+        "en": "Custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes.",
+        "zh": "自定义插件索引：在“发现”标签页浏览并安装索引中的组合包。"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "market",
+          "index",
+          "discover"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007135,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-personalized-recommendations",
+      "title": {
+        "en": "Recommendations",
+        "zh": "个性化推荐"
+      },
+      "description": {
+        "en": "Personalized pages and built-in plugin recommendations offered as cards below answers.",
+        "zh": "在回答下方以卡片形式提供个性化页面与内置插件推荐。"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "recommendation",
+          "cards"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007218,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-deepseek-chat-import",
+      "title": {
+        "en": "Chat import",
+        "zh": "聊天记录导入"
+      },
+      "description": {
+        "en": "Import DeepSeek chat exports as stored Sessions in a chosen Workspace.",
+        "zh": "把 DeepSeek 聊天导出导入为选定工作区中的会话。"
+      },
+      "metadata": {
+        "category": "integration",
+        "keywords": [
+          "import",
+          "chat",
+          "migration"
+        ],
+        "labels": [
+          "experimental"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-cua-bundle",
+      "title": {
+        "en": "Computer Use",
+        "zh": "电脑操作（CUA）"
+      },
+      "description": {
+        "en": "Optional macOS Computer Use and permission setup.",
+        "zh": "可选的 macOS 电脑操作能力与权限设置。"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "computer use",
+          "macos",
+          "automation"
+        ],
+        "labels": [
+          "experimental",
+          "macos"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795006963,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
